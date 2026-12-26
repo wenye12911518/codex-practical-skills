@@ -1,5 +1,9 @@
 # codex-practical-skills
 
+[![Tests](https://github.com/wenye12911518/codex-practical-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/codex-practical-skills/actions/workflows/tests.yml) · [中文](README.md)
+
+Check a release before publishing it. [See the worked example](CASE_STUDY.md) with [Viral Lens](https://github.com/wenye12911518/viral-lens) and [Scene Reel](https://github.com/wenye12911518/scene-reel). Both archives passed verification and all 16 tests passed after extraction.
+
 Review release folders, inventory licenses and compare a ZIP with its source.
 
 Local folder → pattern checks → human review → ZIP verification

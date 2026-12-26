@@ -1,5 +1,9 @@
 # Codex Practical Skills
 
+[![Tests](https://github.com/wenye12911518/codex-practical-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/codex-practical-skills/actions/workflows/tests.yml) · [English](README_EN.md)
+
+发布前，先验证用户解压后拿到的代码。[跨项目实测](CASE_STUDY.md)使用 [Viral Lens](https://github.com/wenye12911518/viral-lens) 和 [Scene Reel](https://github.com/wenye12911518/scene-reel) 完成打包校验，解包后 16 项测试全部通过。
+
 将所需的技能子目录复制到项目的 .agents/skills/ 下。完整流程使用 $github-local-rc，单项检查可选其余三个技能。
 
 - [$github-local-rc](skills/github-local-rc/SKILL.md) 生成本地候选 ZIP、SHA-256 和解包复测目录。无需 GitHub 账号，不联网发布。
