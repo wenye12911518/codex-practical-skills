@@ -60,3 +60,13 @@ python skills/release-privacy/scripts/check.py skills
 ~~~
 
 详细模式和错误信息可能含路径。扫描不覆盖所有凭据，二进制、过大文件和跳过项一律另审。只对可信目录运行。 运行结果请存到仓库外或 private/。命令行功能无需智能体。
+
+## 版本与演示 · v1.0.1
+
+用单文件示例核对清单、验证 ZIP 并运行解包后的代码。
+
+[下载与校验](https://github.com/wenye12911518/codex-practical-skills/releases/tag/v1.0.1) · [MP4](https://github.com/wenye12911518/codex-practical-skills/releases/download/v1.0.1/demo.mp4) · [PNG](https://github.com/wenye12911518/codex-practical-skills/releases/download/v1.0.1/preview.png)
+
+![用单文件示例核对清单、验证 ZIP 并运行解包后的代码。](https://github.com/wenye12911518/codex-practical-skills/releases/download/v1.0.1/preview.png)
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)

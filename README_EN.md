@@ -37,3 +37,13 @@ python -B -m unittest
 No account, service, API key or cloud assistant is required for the CLI. Optional Python settings in .env.example must be set in the shell. The application does not load dotenv files. Keep private data outside the repository. Detailed mode and errors may disclose paths. Review excluded, binary and oversized files separately. Scan trusted local folders only.
 
 Original work is under the [MIT License](LICENSE). See [credits](NOTICE.md), [security](SECURITY.md) and [Chinese documentation](README.md).
+
+## Release and demo · v1.0.1
+
+Check a one-file release, verify its ZIP and run the extracted Python file.
+
+[Downloads and checksums](https://github.com/wenye12911518/codex-practical-skills/releases/tag/v1.0.1) · [MP4](https://github.com/wenye12911518/codex-practical-skills/releases/download/v1.0.1/demo.mp4) · [PNG](https://github.com/wenye12911518/codex-practical-skills/releases/download/v1.0.1/preview.png)
+
+![Check a one-file release, verify its ZIP and run the extracted Python file.](https://github.com/wenye12911518/codex-practical-skills/releases/download/v1.0.1/preview.png)
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
