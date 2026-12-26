@@ -10,7 +10,7 @@
 
 示例请求：请对 dist 目录执行 $release-privacy，仅输出风险类别和位置。
 
-这些是供智能体执行的工作指引，不能保证发现所有泄露。采用 MIT + NO CLAUDE (MITNC-1.0)，详见 LICENSE。
+这些是供智能体执行的工作指引，不能保证发现所有泄露。采用 [MIT 许可证](LICENSE)。
 
 ## 一次完成本地候选打包
 
@@ -55,4 +55,4 @@ python -B -m unittest
 python skills/release-privacy/scripts/check.py skills
 ~~~
 
-详细模式和错误信息可能含路径。扫描不覆盖所有凭据，二进制、过大文件和跳过项一律另审。只对可信目录运行。 运行结果请存到仓库外或 private/。命令行功能无需智能体。MITNC-1.0 对使用主体有限制，见 [协议来源](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)。
+详细模式和错误信息可能含路径。扫描不覆盖所有凭据，二进制、过大文件和跳过项一律另审。只对可信目录运行。 运行结果请存到仓库外或 private/。命令行功能无需智能体。

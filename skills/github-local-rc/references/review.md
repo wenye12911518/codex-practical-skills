@@ -3,7 +3,7 @@
 ## 公开内容
 
 - 中文 README.md、README_EN.md、LICENSE、NOTICE.md、SECURITY.md、.gitignore。按技术栈补齐依赖版本、启动方式、流程图或文字数据流、最小示例、异常处理和测试。仅在确有配置时加入 .env.example，说明是否自动加载。核心功能依赖第三方账户、智能体或内部服务时，指出替换接口与离线限制。
-- 本用户原创且有授权的项目默认采用 MIT + NO CLAUDE（MITNC-1.0），对照 https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE 。使用经核对的协议原文，只调整权利人。未确定时暂用项目 contributors 并列为待复核。注明主体限制，不承诺满足开源扶持资格。已有许可或多人贡献先核实权利，不能直接换证。
+- 对本工具集的原创内容，使用[标准 MIT 许可证](https://opensource.org/license/mit)，保留版权声明。打包其他项目时遵循该项目的授权，已有许可或多人贡献时先核实权利。
 - 区分独立实现、接口兼容、外部依赖、参考项目与实际复制或修改。记录名称、作者、版本、来源、许可证、修改范围。保留适用的版权、NOTICE 及许可证全文。确认再分发权限，未知权属内容单独隔离。
 
 ## 隐私优先

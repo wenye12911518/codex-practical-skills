@@ -32,4 +32,4 @@ python -B -m unittest
 
 No account, service, API key or cloud assistant is required for the CLI. Optional Python settings in .env.example must be set in the shell. The application does not load dotenv files. Keep private data outside the repository. Detailed mode and errors may disclose paths. Review excluded, binary and oversized files separately. Scan trusted local folders only.
 
-Original work is under [MIT + NO CLAUDE](LICENSE), which restricts eligible users. See [credits](NOTICE.md), [security](SECURITY.md) and [Chinese documentation](README.md).
+Original work is under the [MIT License](LICENSE). See [credits](NOTICE.md), [security](SECURITY.md) and [Chinese documentation](README.md).
