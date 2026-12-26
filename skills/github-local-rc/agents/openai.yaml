@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 本地发布候选打包"
+  short_description: "脱敏检查、白名单打包、解包复测并隔离内部审计资料，全程不发布"
+  default_prompt: "使用 $github-local-rc 为指定项目生成本地发布候选包，不上传或推送。"
