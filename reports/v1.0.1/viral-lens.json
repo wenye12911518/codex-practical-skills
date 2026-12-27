@@ -1,0 +1,51 @@
+{
+  "project": "viral-lens",
+  "tag": "v1.0.1",
+  "commit": "77ba12a3bdba096aa7fa5184973d7ab9a0b7c591",
+  "baseline": "77ba12a3bdba096aa7fa5184973d7ab9a0b7c591",
+  "license": "MIT",
+  "baseline_license": "MIT",
+  "historical": {
+    "tag": "v1.0.0",
+    "commit": "276587b7382c13add356762c80ad742fd96098cd",
+    "license": "MITNC-1.0 (declared)",
+    "different": true
+  },
+  "assets": [
+    {
+      "name": "viral-lens-v1.0.1.zip",
+      "sha256": "55ff55d4de9d4f732296694a936b3d6f5b07dcdbbf5c428e71a580e7ab457032",
+      "match": true
+    },
+    {
+      "name": "preview.png",
+      "sha256": "e7f46c233f006dd927f82e7bb3ade386cfa209ed58b193f5bc4dc532c6f4e97f",
+      "match": true
+    },
+    {
+      "name": "demo.mp4",
+      "sha256": "17afc5c8eb6b9fac5cb6b7a43af7191811c7abbf7505f85c4a8e38362302fbe1",
+      "match": true
+    }
+  ],
+  "zip": {
+    "tracked": 21,
+    "files": 21,
+    "missing": 0,
+    "extra": 0,
+    "changed": 0,
+    "commit_comment": true
+  },
+  "checks": {
+    "tag_is_mit": true,
+    "baseline_is_mit": true,
+    "license_matches": true,
+    "README.md": true,
+    "README_EN.md": true,
+    "CHANGELOG.md": true,
+    "hashes": true,
+    "zip_contents": true,
+    "zip_commit": true
+  },
+  "status": "PASS"
+}

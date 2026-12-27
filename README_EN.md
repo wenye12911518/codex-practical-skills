@@ -8,7 +8,13 @@ Review release folders, inventory licenses and compare a ZIP with its source.
 
 Local folder → pattern checks → human review → ZIP verification
 
-## Four skills
+## Five skills on main
+
+[Release Doctor](skills/release-doctor/SKILL.md) compares a full-source release ZIP against its Git tag, checks bilingual release links and MIT license consistency, and verifies the supplied checksum list. Run it offline using Python 3.12 and Git. The v1.0.1 download still contains the original four skills.
+
+[Reproduce the three-project check](reports/v1.0.1/README.md) · [Python entry point](skills/release-doctor/scripts/doctor.py)
+
+## Local packaging
 
 Use github-local-rc for the full local workflow, or release-privacy, license-inventory and release-manifest separately. No remote release is created. In an isolated working copy, prepare a stage folder of selected UTF-8 files up to 4 MB each. Use fresh manifest and output paths.
 

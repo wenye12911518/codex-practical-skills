@@ -1,0 +1,51 @@
+{
+  "project": "scene-reel",
+  "tag": "v1.0.1",
+  "commit": "810a58d5b03a7d77265d2542a52270a79ac56eff",
+  "baseline": "810a58d5b03a7d77265d2542a52270a79ac56eff",
+  "license": "MIT",
+  "baseline_license": "MIT",
+  "historical": {
+    "tag": "v1.0.0",
+    "commit": "628f64221c0e4a1cc7e46e558f176c4d68e837fd",
+    "license": "MITNC-1.0 (declared)",
+    "different": true
+  },
+  "assets": [
+    {
+      "name": "scene-reel-v1.0.1.zip",
+      "sha256": "73b94e11c3a6d76da509d1b0ac5ba3cccc59652d59b15e85cccc836bf39c7e61",
+      "match": true
+    },
+    {
+      "name": "preview.png",
+      "sha256": "3cd2c72d888e3e2d4b8f5510412c33a4c69913aba332509938139d03e9fb7b3c",
+      "match": true
+    },
+    {
+      "name": "demo.mp4",
+      "sha256": "caacb5d68b0f11c8f875b1f625470928ed6ac4522240b9f04e3760299b4fee05",
+      "match": true
+    }
+  ],
+  "zip": {
+    "tracked": 21,
+    "files": 21,
+    "missing": 0,
+    "extra": 0,
+    "changed": 0,
+    "commit_comment": true
+  },
+  "checks": {
+    "tag_is_mit": true,
+    "baseline_is_mit": true,
+    "license_matches": true,
+    "README.md": true,
+    "README_EN.md": true,
+    "CHANGELOG.md": true,
+    "hashes": true,
+    "zip_contents": true,
+    "zip_commit": true
+  },
+  "status": "PASS"
+}

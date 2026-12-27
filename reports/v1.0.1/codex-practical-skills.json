@@ -1,0 +1,51 @@
+{
+  "project": "codex-practical-skills",
+  "tag": "v1.0.1",
+  "commit": "4a9ab2671a9d7a704cde651917364ba68dae6710",
+  "baseline": "4a9ab2671a9d7a704cde651917364ba68dae6710",
+  "license": "MIT",
+  "baseline_license": "MIT",
+  "historical": {
+    "tag": "v1.0.0",
+    "commit": "36c4f9cf5185c7c67d25124c820048350f01bccb",
+    "license": "MITNC-1.0 (declared)",
+    "different": true
+  },
+  "assets": [
+    {
+      "name": "codex-practical-skills-v1.0.1.zip",
+      "sha256": "64a4e4511d6b9c0862276e705548b56ad8a76d16ccfd0ed9bc45685841d608f5",
+      "match": true
+    },
+    {
+      "name": "preview.png",
+      "sha256": "0ed5d13a9b75085834767f1bf933056f2d96ded3dfbfb8c0493deecb4551f2d4",
+      "match": true
+    },
+    {
+      "name": "demo.mp4",
+      "sha256": "979bdb7fb77c1f81e6e0e72d18aec3c084444e84443845c35266c0510fe2f0e8",
+      "match": true
+    }
+  ],
+  "zip": {
+    "tracked": 32,
+    "files": 32,
+    "missing": 0,
+    "extra": 0,
+    "changed": 0,
+    "commit_comment": true
+  },
+  "checks": {
+    "tag_is_mit": true,
+    "baseline_is_mit": true,
+    "license_matches": true,
+    "README.md": true,
+    "README_EN.md": true,
+    "CHANGELOG.md": true,
+    "hashes": true,
+    "zip_contents": true,
+    "zip_commit": true
+  },
+  "status": "PASS"
+}

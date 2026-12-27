@@ -1,5 +1,10 @@
 # Changelog / 版本记录
 
+## Unreleased / 尚未发版
+
+- Added release-doctor, offline regression tests and [three public release checks](reports/v1.0.1/README.md).
+- 新增发布一致性检查技能、离线回归测试和三份可复现的核验结果。
+
 ## [v1.0.1](https://github.com/wenye12911518/codex-practical-skills/compare/v1.0.0...v1.0.1)
 
 - Adopted the standard MIT License for original work. Third-party notices remain in NOTICE.md.

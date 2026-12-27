@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Doctor"
+  short_description: "Check release ZIPs, tags, docs and MIT license drift"
+  default_prompt: "Use $release-doctor to compare my release assets with the Git tag and report any mismatches."

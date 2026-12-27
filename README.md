@@ -4,6 +4,14 @@
 
 发布前，先验证用户解压后拿到的代码。[跨项目实测](CASE_STUDY.md)使用 [Viral Lens](https://github.com/wenye12911518/viral-lens) 和 [Scene Reel](https://github.com/wenye12911518/scene-reel) 完成打包校验，解包后 16 项测试全部通过。
 
+## [Release Doctor](skills/release-doctor/SKILL.md) · 发布一致性检查
+
+从 main 获取第五个技能 `$release-doctor`。v1.0.1 安装包仍含原来的四个技能。用本地 Git 仓库和已下载的正式附件核对标签、双语文档、MIT 许可、ZIP 内容和校验值。脚本只读，不执行目标代码。
+
+[三个项目实测与复现命令](reports/v1.0.1/README.md) · [检查脚本](skills/release-doctor/scripts/doctor.py)
+
+## 安装与本地打包
+
 将所需的技能子目录复制到项目的 .agents/skills/ 下。完整流程使用 $github-local-rc，单项检查可选其余三个技能。
 
 - [$github-local-rc](skills/github-local-rc/SKILL.md) 生成本地候选 ZIP、SHA-256 和解包复测目录。无需 GitHub 账号，不联网发布。
